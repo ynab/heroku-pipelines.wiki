@@ -1,0 +1,1 @@
+bugcrowd https://bugcrowd.com/juniorhero
